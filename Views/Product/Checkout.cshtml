@@ -1,4 +1,20 @@
-﻿@page
-@model IT_ELECTIVE_2_MIDTERM_H1_H2_H3.Views.Product.CheckoutModel
-@{
-}
+﻿@model IT_ELECTIVE_2_MIDTERM_H1_H2_H3.Dtos.CheckoutFormDTO
+<h2 class="mb-4">💳 Checkout</h2>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form asp-action="ProcessCheckout" method="post" class="card p-4">
+            <div asp-validation-summary="All" class="text-danger mb-3"></div>
+            <div class="mb-3">
+                <label class="form-label">Customer Name *</label>
+                <input asp-for="CustomerName" class="form-control" />
+                <span asp-validation-for="CustomerName" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email (Optional)</label>
+                <input asp-for="CustomerEmail" class="form-control" />
+                <span asp-validation-for="CustomerEmail" class="text-danger"></span>
+            </div>
+            <button class="btn btn-primary w-100">Confirm & Pay</button>
+        </form>
+    </div>
+</div>
