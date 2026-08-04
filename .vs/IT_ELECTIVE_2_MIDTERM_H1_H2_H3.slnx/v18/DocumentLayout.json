@@ -1,0 +1,353 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\wwwroot\\css\\retro-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:wwwroot\\css\\retro-theme.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\transactiondetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\transactiondetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\views\\product\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:views\\product\\catalog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|c:\\users\\mjudi\\desktop\\it_elective_2_midterm_h1_h2_h3\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F3A2DF7-5BC7-4C92-BC4D-683D01D2E7F6}|IT_ELECTIVE_2_MIDTERM_H1_H2_H3.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:05:48.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:05:33.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckoutFormDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\CheckoutFormDTO.cs",
+              "RelativeDocumentMoniker": "Dtos\\CheckoutFormDTO.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\CheckoutFormDTO.cs",
+              "RelativeToolTip": "Dtos\\CheckoutFormDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:04:36.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\UpdateCartDTO.cs",
+              "RelativeDocumentMoniker": "Dtos\\UpdateCartDTO.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\UpdateCartDTO.cs",
+              "RelativeToolTip": "Dtos\\UpdateCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:04:12.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddToCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\AddToCartDTO.cs",
+              "RelativeDocumentMoniker": "Dtos\\AddToCartDTO.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Dtos\\AddToCartDTO.cs",
+              "RelativeToolTip": "Dtos\\AddToCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:03:50.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\Transaction.cs",
+              "RelativeToolTip": "Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:03:09.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:02:55.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:02:34.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:02:19.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "retro-theme.css",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\wwwroot\\css\\retro-theme.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\retro-theme.css",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\wwwroot\\css\\retro-theme.css",
+              "RelativeToolTip": "wwwroot\\css\\retro-theme.css",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-08-04T20:10:00.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TransactionDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\TransactionDetail.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\TransactionDetail.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\TransactionDetail.cshtml",
+              "RelativeToolTip": "Views\\Product\\TransactionDetail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:08:44.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\History.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\History.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\History.cshtml",
+              "RelativeToolTip": "Views\\Product\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:08:29.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Receipt.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Receipt.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Receipt.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Receipt.cshtml",
+              "RelativeToolTip": "Views\\Product\\Receipt.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:08:13.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Product\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:08:01.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Cart.cshtml",
+              "RelativeToolTip": "Views\\Product\\Cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:07:46.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Catalog.cshtml",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Catalog.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Catalog.cshtml",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Views\\Product\\Catalog.cshtml",
+              "RelativeToolTip": "Views\\Product\\Catalog.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T20:07:31.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\mjudi\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T20:06:09.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
